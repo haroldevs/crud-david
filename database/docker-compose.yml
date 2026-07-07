@@ -1,0 +1,18 @@
+services:
+  postgres:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: al_fast_postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: david
+      POSTGRES_PASSWORD: 123456
+      POSTGRES_DB: al_fast
+    ports:
+      - "9876:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  postgres_data:
