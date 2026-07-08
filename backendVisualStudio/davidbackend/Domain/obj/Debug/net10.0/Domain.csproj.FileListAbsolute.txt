@@ -1,0 +1,12 @@
+C:\projects\david\backendVisualStudio\davidbackend\Domain\bin\Debug\net10.0\Domain.deps.json
+C:\projects\david\backendVisualStudio\davidbackend\Domain\bin\Debug\net10.0\Domain.dll
+C:\projects\david\backendVisualStudio\davidbackend\Domain\bin\Debug\net10.0\Domain.pdb
+C:\projects\david\backendVisualStudio\davidbackend\Domain\obj\Debug\net10.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\projects\david\backendVisualStudio\davidbackend\Domain\obj\Debug\net10.0\Domain.AssemblyInfoInputs.cache
+C:\projects\david\backendVisualStudio\davidbackend\Domain\obj\Debug\net10.0\Domain.AssemblyInfo.cs
+C:\projects\david\backendVisualStudio\davidbackend\Domain\obj\Debug\net10.0\Domain.csproj.CoreCompileInputs.cache
+C:\projects\david\backendVisualStudio\davidbackend\Domain\obj\Debug\net10.0\Domain.sourcelink.json
+C:\projects\david\backendVisualStudio\davidbackend\Domain\obj\Debug\net10.0\Domain.dll
+C:\projects\david\backendVisualStudio\davidbackend\Domain\obj\Debug\net10.0\refint\Domain.dll
+C:\projects\david\backendVisualStudio\davidbackend\Domain\obj\Debug\net10.0\Domain.pdb
+C:\projects\david\backendVisualStudio\davidbackend\Domain\obj\Debug\net10.0\ref\Domain.dll
